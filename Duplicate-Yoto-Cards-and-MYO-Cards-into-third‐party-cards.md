@@ -68,25 +68,25 @@ Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-p
 - 48B vs 128B Cards
 If you are using 128B MIFARE Ultralight EV1 cards, they must be formatted to 48 bytes using custom commands before copying any Yoto content. You can send these commands using NFC Tools or similar apps.
 
--- Custom NFC Commands:
+* Custom NFC Commands:
 For a fresh, unformatted 128B card, use the following commands:
 
 `A2:03:E1:10:06:00, A2:04:03:04:D8:00, A2:05:00:00:FE:00`
 
-These commands configure the card to appear as a 48B card to the Yoto player. After running these, you can proceed to copy the tag data as outlined above.
+* These commands configure the card to appear as a 48B card to the Yoto player. After running these, you can proceed to copy the tag data as outlined above.
 
 ---
 
 ## FAQ
 
 - What happens if I rewrite a MYO card I cloned? Will the cloned one stop working?
-- No, the cloned card acts as a copy of a MYO card at the time this was cloned, so you can use that MYO again normally.
+* No, the cloned card acts as a copy of a MYO card at the time this was cloned, so you can use that MYO again normally.
 
 - Can I use any NFC cards with Yoto?
-- No, Yoto requires specific cards (MIFARE Ultralight EV1, 48B) to work. Generic NFC cards or those formatted to a larger capacity (like 128B) will not work unless properly configured using the above commands.
+* No, Yoto requires specific cards (MIFARE Ultralight EV1, 48B) to work. Generic NFC cards or those formatted to a larger capacity (like 128B) will not work unless properly configured using the above commands.
 
 - Are Yoto cards write-protected?
-- Official Yoto cards are not write-protected and contain a URL to Yoto services. However, unofficial cards can only load and play content on the phone, but they cannot link to content via the Yoto player.
+* Official Yoto cards are not write-protected and contain a URL to Yoto services. However, unofficial cards can only load and play content on the phone, but they cannot link to content via the Yoto player.
 
 ---
 
