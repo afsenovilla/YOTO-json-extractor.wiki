@@ -1,6 +1,3 @@
-# Duplicate Yoto Cards and MYO Cards into Third-Party Cards
-
-
 ## Introduction
 Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-party cards can seem complicated, but the process is simpler than many guides suggest. This guide will walk you through the steps required to copy your Yoto content onto third-party cards using nothing more than a phone and a compatible NFC app.
 
