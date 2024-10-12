@@ -1,5 +1,3 @@
-# YOTO JSON Extractor
-
 Welcome to the **YOTO JSON Extractor** wiki! This project is designed to help users efficiently extract audio and image files from YOTO JSON data, automate metadata processing, and manage media files effectively.
 
 ## Table of Contents
