@@ -1,7 +1,7 @@
 ## Introduction
 Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-party cards can seem complicated, but the process is simpler than many guides suggest. This guide will walk you through the steps required to copy your Yoto content onto third-party cards using nothing more than a phone and a compatible NFC app.
 
-> **Important:** Ensure that your third-party cards are **MIFARE Ultralight EV1 48B** cards. If they are **128B** cards, additional steps are required (see details below).
+> **Important:** Ensure that your third-party cards are **MIFARE Ultralight EV1 48B** cards. If they are **128B** cards, additional steps are required (see [troubleshooting](#troubleshooting) below).
 
 ---
 
@@ -57,7 +57,7 @@ Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-p
 
 ---
 
-## Troubleshooting
+## Troubleshooting {#troubleshooting}
 
 - I hear a beep when I insert the generic card and the content is not playing on Yoto Player
     - **Issue:** The third-party card works on your phone but doesn’t play content on the Yoto player.
