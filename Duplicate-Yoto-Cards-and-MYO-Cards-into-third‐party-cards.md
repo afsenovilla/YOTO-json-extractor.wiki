@@ -67,8 +67,6 @@ Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-p
 
 - 48B vs 128B Cards
     - If you are using 128B MIFARE Ultralight EV1 cards, they must be formatted to 48 bytes using custom commands before copying any Yoto content. You can send these commands using NFC Tools or similar apps.
-
-### Custom NFC Commands:
     - For a fresh, unformatted 128B card, the following commands configure the card to appear as a 48B card to the Yoto player. After running these, you can proceed to copy the tag data as outlined above:
 
 `A2:03:E1:10:06:00, A2:04:03:04:D8:00, A2:05:00:00:FE:00`
