@@ -32,26 +32,26 @@ Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-p
 
 4. Format Your Third-Party NFC Card
 - **Using NFC Tools app**
-   1. Open the NFC Tools app on your phone.
-   2. Navigate to **Other -> Format memory**.
-   3. Tap your third-party NFC card to format it.
+    1. Open the NFC Tools app on your phone.
+    2. Navigate to **Other -> Format memory**.
+    3. Tap your third-party NFC card to format it.
    
 - **Using NXP Tag Writer**
-   1. Open NXP Tag Writer.
-   2. Tap “Erase & Format”.
-   3. Tap your third-party NFC card to format it.
+    1. Open NXP Tag Writer.
+    2. Tap “Erase & Format”.
+    3. Tap your third-party NFC card to format it.
 
 3. Copy the Tag Data
 - **Using NFC Tools app**
-   1. Go to **Other -> Copy tag**.
-   2. Tap your MYO card.
-   3. Now tap your formatted third-party card.
+    1. Go to **Other -> Copy tag**.
+    2. Tap your MYO card.
+    3. Now tap your formatted third-party card.
    
 - **Using NXP Tag Writer**
-   1. Open the NXP Tag Writer app.
-   2. Tap **“Click above to read the tag”** and hold the MYO card to your phone.
-   3. Select **“Write/Edit this content”**.
-   4. Tap **“Save & Write”**, then place the blank NFC card on your phone to copy the data.
+    1. Open the NXP Tag Writer app.
+    2. Tap **“Click above to read the tag”** and hold the MYO card to your phone.
+    3. Select **“Write/Edit this content”**.
+    4. Tap **“Save & Write”**, then place the blank NFC card on your phone to copy the data.
 
 4. Test the Card
 - Insert the third-party card into your Yoto player.
@@ -73,7 +73,7 @@ Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-p
 
 `A2:03:E1:10:06:00, A2:04:03:04:D8:00, A2:05:00:00:FE:00`
 
-    - These commands configure the card to appear as a 48B card to the Yoto player. After running these, you can proceed to copy the tag data as outlined above.
+- These commands configure the card to appear as a 48B card to the Yoto player. After running these, you can proceed to copy the tag data as outlined above.
 
 ---
 
