@@ -1,4 +1,4 @@
-Welcome to the **YOTO JSON Extractor** wiki! This project is designed to help users efficiently extract audio and image files from YOTO JSON data, automate metadata processing, and manage media files effectively.
+Welcome to the **Yoto JSON Extractor** wiki! This project is designed to help users efficiently extract audio and image files from Yoto JSON data, automate metadata processing, and manage media files effectively.
 
 ## Table of Contents
 - [Introduction](#introduction)
@@ -10,10 +10,10 @@ Welcome to the **YOTO JSON Extractor** wiki! This project is designed to help us
 - [Contact](#contact)
 
 ## Introduction
-The YOTO JSON Extractor allows you to download audio tracks and associated images from YOTO cards stored in JSON format. This tool is designed for ease of use, providing an intuitive interface for both beginners and advanced users.
+The Yoto JSON Extractor allows you to download audio tracks and associated images from Yoto cards stored in JSON format. This tool is designed for ease of use, providing an intuitive interface for both beginners and advanced users.
 
 ## Features
-- **Automated Data Extraction:** Quickly extract audio files and images from YOTO JSON data.
+- **Automated Data Extraction:** Quickly extract audio files and images from Yoto JSON data.
 - **Metadata Management:** Automatically add relevant metadata to your audio files.
 - **Customizable Output:** Choose where to save files and organize them into folders.
 - **Progress Tracking:** Monitor the progress of your downloads with an integrated progress bar.
@@ -31,7 +31,7 @@ The YOTO JSON Extractor allows you to download audio tracks and associated image
 1. Run the script using the command line:  
    `python YOTO.py`
    
-2. Paste the YOTO share link from yours cards into the text field and choose your output directory.
+2. Paste the Yoto share link from your cards into the text field and choose your output directory.
 
 3. The tool will automatically extract the audio and images, storing them in organized folders.
 
@@ -43,11 +43,11 @@ We welcome contributions! Please follow these steps to contribute:
 4. Submit a pull request.
 
 ## FAQs
-- **What is a YOTO JSON file?**  
-  A YOTO JSON file contains metadata and resources for audio tracks associated with YOTO cards.
+- **What is a Yoto JSON file?**  
+  A Yoto JSON file contains metadata and resources for audio tracks associated with otoO cards.
   
 - **Can I use this tool on other audio files?**  
-  Currently, the tool is specifically designed for YOTO JSON data.
+  Currently, the tool is specifically designed for Yoto JSON data.
 
 ---
-Thank you for using the YOTO JSON Extractor! Happy extracting!
+Thank you for using the Yoto JSON Extractor! Happy extracting!
