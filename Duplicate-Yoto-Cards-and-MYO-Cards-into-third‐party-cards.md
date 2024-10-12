@@ -1,3 +1,12 @@
+## Table of Contents
+- [Introduction](#introduction)
+- [Prerequisites](#prerequisites)
+- [Step-by-Step Guide](#step-by-Step-guide)
+- [Troubleshooting](#troubleshooting)
+- [FAQ](#faq)
+- [Advanced Info](#advanced-info)
+- [Conclusion](#conclusion)
+
 ## Introduction
 Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-party cards can seem complicated, but the process is simpler than many guides suggest. This guide will walk you through the steps required to copy your Yoto content onto third-party cards using nothing more than a phone and a compatible NFC app.
 
@@ -22,11 +31,11 @@ Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-p
 2. Press the "Link to a card" button, and scan your MYO card.
 
 3. Insert the MYO card into the Yoto player again to start downloading the content.
-    - If your content is already downloaded, skip this step.
-        - Wait a couple minutes and leave the content playing for a bit to make sure the download starts.
-        - It’s best to wait until the download is complete before proceeding to the next step.
-        - You can check if the content is downloaded in your Yoto player trough the App.
-        - If it's not done yet, leave the Yoto Player on while charging and make sure is connected to the internet.
+- If your content is already downloaded, skip this step.
+    - Wait a couple minutes and leave the content playing for a bit to make sure the download starts.
+    - It’s best to wait until the download is complete before proceeding to the next step.
+    - You can check if the content is downloaded in your Yoto player trough the App.
+    - If it's not done yet, leave the Yoto Player on while charging and make sure is connected to the internet.
 
 4. Format Your Third-Party NFC Card
 - **Using NFC Tools app**
