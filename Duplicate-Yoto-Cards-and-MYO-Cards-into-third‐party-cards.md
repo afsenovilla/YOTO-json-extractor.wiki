@@ -25,37 +25,37 @@ Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-p
 2. Press the "Link to a card" button, and scan your MYO card.
 
 3. Insert the MYO card into the Yoto player again to start downloading the content.
-- Wait a couple minutes and leave the content playing for a bit to make sure the download starts.
-- It’s best to wait until the download is complete before proceeding to the next step.
-- You can check if the content is downloaded in your Yoto player trough the App.
-- If it's not done yet, leave the Yoto Player on while charging and make sure is connected to the internet.
+    - Wait a couple minutes and leave the content playing for a bit to make sure the download starts.
+    - It’s best to wait until the download is complete before proceeding to the next step.
+    - You can check if the content is downloaded in your Yoto player trough the App.
+    - If it's not done yet, leave the Yoto Player on while charging and make sure is connected to the internet.
 
 4. Format Your Third-Party NFC Card
 - **Using NFC Tools app**
-    1. Open the NFC Tools app on your phone.
-    2. Navigate to **Other -> Format memory**.
-    3. Tap your third-party NFC card to format it.
+    - Open the NFC Tools app on your phone.
+    - Navigate to **Other -> Format memory**.
+    - Tap your third-party NFC card to format it.
    
 - **Using NXP Tag Writer**
-    1. Open NXP Tag Writer.
-    2. Tap “Erase & Format”.
-    3. Tap your third-party NFC card to format it.
+    - Open NXP Tag Writer.
+    - Tap “Erase & Format”.
+    - Tap your third-party NFC card to format it.
 
 3. Copy the Tag Data
 - **Using NFC Tools app**
-    1. Go to **Other -> Copy tag**.
-    2. Tap your MYO card.
-    3. Now tap your formatted third-party card.
+    - Go to **Other -> Copy tag**.
+    - Tap your MYO card.
+    - Now tap your formatted third-party card.
    
 - **Using NXP Tag Writer**
-    1. Open the NXP Tag Writer app.
-    2. Tap **“Click above to read the tag”** and hold the MYO card to your phone.
-    3. Select **“Write/Edit this content”**.
-    4. Tap **“Save & Write”**, then place the blank NFC card on your phone to copy the data.
+    - Open the NXP Tag Writer app.
+    - Tap **“Click above to read the tag”** and hold the MYO card to your phone.
+    - Select **“Write/Edit this content”**.
+    - Tap **“Save & Write”**, then place the blank NFC card on your phone to copy the data.
 
 4. Test the Card
-- Insert the third-party card into your Yoto player.
-- The content should now play from the new card. It will even remember the playback point if you had already started the content.
+    - Insert the third-party card into your Yoto player.
+    - The content should now play from the new card. It will even remember the playback point if you had already started the content.
 
 ---
 
@@ -68,12 +68,10 @@ Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-p
 - 48B vs 128B Cards
     - If you are using 128B MIFARE Ultralight EV1 cards, they must be formatted to 48 bytes using custom commands before copying any Yoto content. You can send these commands using NFC Tools or similar apps.
 
-* Custom NFC Commands:
-- For a fresh, unformatted 128B card, use the following commands:
+### Custom NFC Commands:
+    - For a fresh, unformatted 128B card, the following commands configure the card to appear as a 48B card to the Yoto player. After running these, you can proceed to copy the tag data as outlined above:
 
 `A2:03:E1:10:06:00, A2:04:03:04:D8:00, A2:05:00:00:FE:00`
-
-- These commands configure the card to appear as a 48B card to the Yoto player. After running these, you can proceed to copy the tag data as outlined above.
 
 ---
 
