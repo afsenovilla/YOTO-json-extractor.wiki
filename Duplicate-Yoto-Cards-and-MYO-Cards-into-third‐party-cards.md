@@ -57,7 +57,7 @@ Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-p
 
 ---
 
-## Troubleshooting {#troubleshooting}
+## Troubleshooting
 
 - I hear a beep when I insert the generic card and the content is not playing on Yoto Player
     - **Issue:** The third-party card works on your phone but doesn’t play content on the Yoto player.
