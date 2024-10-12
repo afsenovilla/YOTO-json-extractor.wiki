@@ -26,16 +26,16 @@ Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-p
 
 ## Step-by-Step Guide
 
-1. Choose the content you wanna duplicate using the Yoto App.
+1. Choose the content you want to duplicate using the Yoto App.
 
 2. Press the "Link to a card" button, and scan your MYO card.
 
 3. Insert the MYO card into the Yoto player again to start downloading the content.
 - If your content is already downloaded, skip this step.
-    - Wait a couple minutes and leave the content playing for a bit to make sure the download starts.
+    - Wait a couple of minutes and leave the content playing for a bit to make sure the download starts.
     - It’s best to wait until the download is complete before proceeding to the next step.
-    - You can check if the content is downloaded in your Yoto player trough the App.
-    - If it's not done yet, leave the Yoto Player on while charging and make sure is connected to the internet.
+    - You can check if the content is downloaded to your Yoto player through the App.
+    - If it's not done yet, leave the Yoto Player on while charging and make sure it's connected to the Internet.
 
 4. Format Your Third-Party NFC Card
 - **Using NFC Tools app**
@@ -68,9 +68,9 @@ Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-p
 
 ## Troubleshooting
 
-- I hear a beep when I insert the generic card and the content is not playing on Yoto Player
+- I hear a beep when I insert the third-party card and the content is not playing on the Yoto Player
     - **Issue:** The third-party card works on your phone but doesn’t play content on the Yoto player.
-    - **Solution:** Insert the MYO card into the Yoto player again to start downloading the content. It’s best to wait until the download is complete before proceeding to the next steps. You can check if the content is downloaded in your Yoto player trough the App. If it's not done yet, leave the Yoto Player on while charging and make sure is connected to the internet.
+    - **Solution:** Insert the MYO card into the Yoto player again to start downloading the content. It’s best to wait until the download is complete before proceeding to the next steps. You can check if the content is downloaded to your Yoto player through the App. If it's not done yet, leave the Yoto Player on while charging and make sure it's connected to the Internet.
 
 - 48B vs 128B Cards
     - If you are using 128B MIFARE Ultralight EV1 cards, they must be formatted to 48 bytes using custom commands before copying any Yoto content. You can send these commands using NFC Tools or similar apps.
