@@ -54,8 +54,8 @@ Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-p
     - Tap **“Save & Write”**, then place the blank NFC card on your phone to copy the data.
 
 4. Test the Card
-    - Insert the third-party card into your Yoto player.
-    - The content should now play from the new card. It will even remember the playback point if you had already started the content.
+- Insert the third-party card into your Yoto player.
+- The content should now play from the new card. It will even remember the playback point if you had already started the content.
 
 ---
 
