@@ -22,10 +22,11 @@ Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-p
 2. Press the "Link to a card" button, and scan your MYO card.
 
 3. Insert the MYO card into the Yoto player again to start downloading the content.
-    - Wait a couple minutes and leave the content playing for a bit to make sure the download starts.
-    - It’s best to wait until the download is complete before proceeding to the next step.
-    - You can check if the content is downloaded in your Yoto player trough the App.
-    - If it's not done yet, leave the Yoto Player on while charging and make sure is connected to the internet.
+    - If your content is already downloaded, skip this step.
+        - Wait a couple minutes and leave the content playing for a bit to make sure the download starts.
+        - It’s best to wait until the download is complete before proceeding to the next step.
+        - You can check if the content is downloaded in your Yoto player trough the App.
+        - If it's not done yet, leave the Yoto Player on while charging and make sure is connected to the internet.
 
 4. Format Your Third-Party NFC Card
 - **Using NFC Tools app**
@@ -66,7 +67,7 @@ Duplicating Yoto cards onto generic MIFARE Ultralight EV1 cards or other third-p
     - If you are using 128B MIFARE Ultralight EV1 cards, they must be formatted to 48 bytes using custom commands before copying any Yoto content. You can send these commands using NFC Tools or similar apps.
     - For a fresh, unformatted 128B card, the following commands configure the card to appear as a 48B card to the Yoto player. After running these, you can proceed to copy the tag data as outlined above:
 
-`A2:03:E1:10:06:00, A2:04:03:04:D8:00, A2:05:00:00:FE:00`
+> `A2:03:E1:10:06:00, A2:04:03:04:D8:00, A2:05:00:00:FE:00`
 
 ---
 
